@@ -55,8 +55,11 @@ Skeleton의 관절 위치는 각 사람의 root 위치를
 기준으로 상대 좌표로 변환합니다.
 
 단위 변환과 함께 서버의 보정 좌표계와
-USD Stage의 원점 및 축 방향(Z-up)이
+`/World/MetaSejong_People`의 좌표계가
 일치하는지 확인해야 합니다.
+
+USD Stage의 원점, 축 방향(Z-up) 및
+부모 Xform의 변환 설정도 확인해야 합니다.
 
 ## 시작하기 전에
 
